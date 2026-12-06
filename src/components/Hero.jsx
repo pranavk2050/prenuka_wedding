@@ -231,7 +231,22 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.9 }}
           className="flex flex-wrap gap-3 mt-10 justify-center"
         >
-          <Link to="/schedule" className="btn-gold">View Schedule</Link>
+          <a
+            href="https://renuka-pranav-wedding.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-gold flex items-center gap-2"
+          >
+            💌 View Invitation
+          </a>
+          <Link to="/schedule"
+            className="px-5 py-2.5 rounded-lg text-sm font-medium font-body border transition-all duration-200"
+            style={{ borderColor: 'rgba(201,151,47,0.3)', color: 'rgba(245,237,214,0.75)' }}
+            onMouseEnter={e => { e.currentTarget.style.borderColor='rgba(201,151,47,0.6)'; e.currentTarget.style.color='#F5EDD6'; e.currentTarget.style.background='rgba(201,151,47,0.08)' }}
+            onMouseLeave={e => { e.currentTarget.style.borderColor='rgba(201,151,47,0.3)'; e.currentTarget.style.color='rgba(245,237,214,0.75)'; e.currentTarget.style.background='' }}
+          >
+            View Schedule
+          </Link>
           <Link to="/guests"
             className="px-5 py-2.5 rounded-lg text-sm font-medium font-body border transition-all duration-200"
             style={{ borderColor: 'rgba(201,151,47,0.3)', color: 'rgba(245,237,214,0.75)' }}
